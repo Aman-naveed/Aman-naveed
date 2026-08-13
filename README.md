@@ -1,15 +1,5 @@
 <h1 align="center">Hi there, I'm Aman Naveed 👋</h1>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2EA0DE&center=true&vCenter=true&width=600&lines=BS+IT+Student+%40+UMT;Mobile+%26+Software+Developer;Flutter+%7C+Python+%7C+Java+%7C+C%2B%2B;Open+to+Remote+Internships+%2F+Entry-Level+Roles" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Location-Lahore%2C%20Pakistan-2EA0DE?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Availability-Open%20to%20Remote%20%2F%20US%20Hours-success?style=for-the-badge" />
-</p>
-
----
 
 ### 🧭 About Me
 
